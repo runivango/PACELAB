@@ -1,0 +1,6 @@
+{
+  "name": "Altiplano 210",
+  "description": "Plataforma integral de control de carga mecánica, fisiológica, bioquímica y nutricional para maratón sub-2:10:00 en altitud (Bogotá).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
